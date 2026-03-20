@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eliminación de Datos – Manage Ads</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --bg: #f7f5f0; --surface: #ffffff; --ink: #1a1a1a; --ink-muted: #5a5a5a;
+      --accent: #a63228; --accent-light: #fdf0ef; --border: #e0ddd6; --radius: 12px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--ink); min-height: 100vh; padding: 0 0 80px; }
+    header { background: var(--accent); color: #fff; padding: 60px 24px 40px; text-align: center; }
+    header .label { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; opacity: 0.7; margin-bottom: 12px; }
+    header h1 { font-family: 'Playfair Display', serif; font-size: clamp(26px, 5vw, 42px); font-weight: 600; line-height: 1.2; }
+    header p { margin-top: 14px; font-size: 15px; opacity: 0.8; max-width: 520px; margin-left: auto; margin-right: auto; line-height: 1.6; }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 24px 0; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 36px 40px; margin-bottom: 24px; }
+    .card h2 { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 600; color: var(--accent); margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+    .card p, .card li { font-size: 15px; line-height: 1.75; color: var(--ink-muted); }
+    .card ul { padding-left: 20px; margin-top: 10px; }
+    .card li { margin-bottom: 6px; }
+    .alert { background: var(--accent-light); border-left: 3px solid var(--accent); border-radius: 6px; padding: 14px 18px; margin-top: 16px; font-size: 14px; color: var(--accent); line-height: 1.6; }
+    .steps { display: flex; flex-direction: column; gap: 16px; margin-top: 8px; }
+    .step { display: flex; gap: 18px; align-items: flex-start; }
+    .step-number { flex-shrink: 0; width: 36px; height: 36px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 15px; font-weight: 600; display: flex; align-items: center; justify-content: center; }
+    .step-content h3 { font-size: 15px; font-weight: 600; color: var(--ink); margin-bottom: 4px; }
+    .step-content p { font-size: 14px; color: var(--ink-muted); line-height: 1.65; }
+    .contact-box { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px 40px; margin-bottom: 24px; text-align: center; }
+    .contact-box h2 { font-family: 'Playfair Display', serif; font-size: 20px; color: var(--accent); margin-bottom: 12px; }
+    .contact-box p { font-size: 15px; color: var(--ink-muted); line-height: 1.7; }
+    .email-btn { display: inline-block; margin-top: 18px; background: var(--accent); color: #fff; font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 500; padding: 12px 28px; border-radius: 8px; text-decoration: none; transition: opacity 0.2s; }
+    .email-btn:hover { opacity: 0.85; }
+    footer { text-align: center; margin-top: 48px; font-size: 13px; color: var(--ink-muted); }
+  </style>
+</head>
+<body>
+<header>
+  <div class="label">Privacidad &amp; Datos</div>
+  <h1>Eliminación de Datos del Usuario</h1>
+  <p>Tienes derecho a solicitar la eliminación de todos los datos asociados a tu cuenta en Manage Ads.</p>
+</header>
+<main>
+  <div class="card">
+    <h2>¿Qué ocurre cuando solicitas la eliminación?</h2>
+    <p>Al solicitar la eliminación de tus datos, eliminaremos toda la información personal recopilada a través de nuestra aplicación, incluyendo los datos obtenidos mediante el inicio de sesión con Facebook/Meta. Esto incluye:</p>
+    <ul>
+      <li>Información de perfil (nombre, correo electrónico, foto);</li>
+      <li>Historial de actividad dentro de la aplicación;</li>
+      <li>Preferencias y configuraciones guardadas;</li>
+      <li>Cualquier otro dato personal vinculado a tu cuenta.</li>
+    </ul>
+    <div class="alert">⚠️ La eliminación de datos es permanente e irreversible. Una vez confirmada, no será posible recuperar la información eliminada.</div>
+  </div>
+  <div class="card">
+    <h2>Cómo solicitar la eliminación de tus datos</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-number">1</div>
+        <div class="step-content">
+          <h3>Accede a la configuración de Facebook</h3>
+          <p>En Facebook, ve a <strong>Configuración y privacidad → Configuración → Aplicaciones y sitios web</strong>.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">2</div>
+        <div class="step-content">
+          <h3>Encuentra nuestra aplicación</h3>
+          <p>Localiza <strong>Manage Ads</strong> en la lista de aplicaciones conectadas a tu cuenta.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">3</div>
+        <div class="step-content">
+          <h3>Elimina la aplicación</h3>
+          <p>Haz clic en <strong>Eliminar</strong> junto a la app. Esto revoca el acceso y solicita la eliminación de tus datos.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">4</div>
+        <div class="step-content">
+          <h3>Confirma por correo (opcional)</h3>
+          <p>Para garantizar la eliminación completa, también puedes enviarnos un correo directamente (ver abajo).</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Plazo para la eliminación</h2>
+    <p>Tras recibir tu solicitud, procesaremos la eliminación de tus datos en un plazo máximo de <strong>30 días</strong>. Recibirás una confirmación por correo cuando el proceso haya concluido.</p>
+    <p style="margin-top:12px;">Algunos datos pueden conservarse por un período mayor cuando así lo exija la ley, obligaciones contractuales o razones de seguridad, siempre por el tiempo mínimo necesario.</p>
+  </div>
+  <div class="contact-box">
+    <h2>¿Prefieres solicitarlo directamente?</h2>
+    <p>Envíanos un correo con el asunto <strong>"Eliminación de Datos"</strong> indicando tu nombre y el correo vinculado a tu cuenta. Te responderemos en un plazo de 5 días hábiles.</p>
+    <a href="mailto:triunfo0794@gmail.com" class="email-btn">✉ Enviar solicitud por correo</a>
+  </div>
+  <footer>&copy; 2026 Manage Ads — Todos los derechos reservados.</footer>
+</main>
+</body>
+</html>
